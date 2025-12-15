@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Mateja 👋
 
-<!--
-**MKCode-Official/MKCode-Official** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Front-End Developer & IT Student  
+I build clean, responsive websites using HTML, CSS and JavaScript.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Responsive Design
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+- Portfolio Website
+- Cafe Website
+- JavaScript Mini Apps
+
+### 📫 Contact
+- Email: mkcodeofficial@gmail.com
+- Portfolio: https://your-portfolio-link
+- GitHub: https://github.com/yourusername
